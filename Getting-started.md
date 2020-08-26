@@ -6,7 +6,7 @@ Before we will define first subdomain route, let's tell our application that we 
 public void ConfigureServices(IServiceCollection services)
 {
     services.AddSubdomains();
-    services.AddMvc();
+    services.AddMvc(x => x.EnableEndpointRouting = false);
 }
 ```
 
